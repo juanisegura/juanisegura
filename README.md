@@ -1,140 +1,110 @@
 <div align="center">
 
-  <h2>Juan Ignacio Segura</h2>
-  <h3>Desarrollador de Software · Fundador de INTEA</h3>
+# Juan Ignacio Segura
 
-  <p>
-    Backend · Infraestructura · Productos SaaS · IA aplicada<br>
-    Buenos Aires, Argentina
-  </p>
+**Desarrollador fullstack y backend · Infraestructura y DevOps · Director de [INTEA Technologies](https://intea.com.ar)**
 
-  <p>
-    <a href="mailto:jigsegura03@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="email"/>
-    </a>
-    <a href="https://www.linkedin.com/in/juanigsegura/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="linkedin"/>
-    </a>
-    <a href="https://intea.com.ar" target="_blank">
-      <img src="https://img.shields.io/badge/INTEA-181818?style=flat&logo=googlechrome&logoColor=white" alt="intea"/>
-    </a>
-    <a href="https://tuportafolio.com.ar/juan-ignacio-segura/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-181818?style=flat&logo=googlechrome&logoColor=white" alt="portfolio"/>
-    </a>
-    <img src="https://img.shields.io/github/followers/juanisegura?style=flat&color=58a6ff&logo=github" alt="followers"/>
-  </p>
+Diseño, construyo, despliego y opero software de punta a punta: desde el agente que corre en el equipo del cliente hasta la API, el panel web, el servidor y los backups.
+
+Buenos Aires, Argentina 🇦🇷 · Español nativo · English: advanced (C1)
+
+<a href="https://www.linkedin.com/in/juanigsegura/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://tuportafolio.com.ar/juan-ignacio-segura/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a> <a href="https://intea.com.ar"><img src="https://img.shields.io/badge/INTEA_Technologies-1f5fa8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="INTEA Technologies"/></a> <a href="mailto:jigsegura03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
 </div>
 
+---
+
+### 👋 Sobre mí
+
+Analista en Sistemas (Universidad Siglo 21) y desarrollador fullstack y backend. Dirijo **INTEA Technologies**, un estudio de desarrollo de software en Buenos Aires, donde hago aplicaciones web, productos SaaS multi-tenant, servicios y agentes de sistema, y la infraestructura donde corren.
+
+- 🧱 **Backend y producto:** Python (FastAPI), Go, TypeScript (Next.js, React, Node.js), PHP (Laravel y vanilla), C#/.NET 8, C/C++.
+- 🖥️ **Infraestructura propia:** servidores Linux y VPS, Docker, despliegues automatizados, DNS, TLS, backups con pruebas de restauración y virtualización con KVM.
+- 🤖 **IA aplicada:** servidores MCP y orquestación de agentes de IA entre varios equipos.
+- 🛠️ **Más de 4 años en soporte técnico y administración de sistemas**, así que también entiendo el problema del lado de quien usa el software.
+
+<details>
+<summary>🇬🇧 <b>English summary</b></summary>
 <br>
 
-### Sobre mí
+Systems Analyst and fullstack/backend developer from Buenos Aires, Argentina. I run **INTEA Technologies**, a software studio, where I design, build, deploy and operate web applications, multi-tenant SaaS products, system services and agents, and the infrastructure underneath them. I work with Python (FastAPI), Go, TypeScript (Next.js/React/Node.js), PHP (Laravel and vanilla), C#/.NET and SQL (PostgreSQL, MySQL, SQLite, Oracle), plus Linux, Docker and automated deployments. I also have 4+ years of IT support and systems administration experience. English: advanced (C1).
 
-Desarrollador de software independiente y fundador de **INTEA**, agencia propia de desarrollo web y software. Trabajo con Python (FastAPI), JavaScript/TypeScript (React, Node.js), PHP vanilla y APIs REST, con foco en productos SaaS propios, automatización de procesos, servidores MCP e infraestructura (VPS, Docker, DNS, backups, despliegues). Cursando Ingeniería en Informática (UADE) y Licenciatura en Informática (Universidad Siglo XXI, 48/50 materias).
+</details>
 
-<br>
+---
 
-### 🛠️ Tech Stack Principal
+### 🚀 En qué estoy trabajando
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,php,mysql,javascript,typescript,react,nodejs,postgres&perline=9" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,aws,gcp,nginx,git,linux,vscode,html,css&perline=9" />
-  </a>
-</p>
-
-<br>
-
-### Productos propios — INTEA
-
-Diseño, desarrollo y opero de punta a punta (backend, infraestructura, deploy, marketing/SEO) los productos SaaS propios de INTEA:
-
-| Producto | Qué es | Stack | Enlace |
+| | Proyecto | Qué hace | Stack |
 |---|---|---|---|
-| **Cerebro MCP** | Servidor MCP con base de conocimiento propia (RAG) para developers — prompts, checklists y contexto técnico vía Model Context Protocol, con planes self-serve y trial | FastAPI + PostgreSQL/pgvector (API) · PHP vanilla (portal, auth, billing) | [→ cerebro.intea.com.ar](https://cerebro.intea.com.ar) |
-| **Casilla Jurídica** | SaaS multi-tenant de gestión para estudios jurídicos (expedientes, clientes, notificaciones, portal de consorcios/clientes) | Laravel + Docker + PostgreSQL | [→ juridica.intea.com.ar](https://juridica.intea.com.ar) |
-| **Neural** | Desarrollo de servidores MCP privados a medida — un "cerebro" propio por cliente para búsqueda de información interna, redacción de documentación y resolución de dudas frecuentes | PHP vanilla + integración configurable de backend de IA | [→ neural.intea.com.ar](https://neural.intea.com.ar) |
+| 🖥️ | **[EverDesk](https://everdesk.com.ar)** *(en desarrollo)* | Gestión remota del parque informático para proveedores de servicios IT: inventario, acceso remoto, impresoras, red, trabajos y facturación, multi-tenant | Agente en **Go** · API **FastAPI** + **PostgreSQL** · panel **Next.js/TypeScript** · Docker Compose en VPS |
+| ⚖️ | **[Casilla Jurídica](https://intea.com.ar/productos/casilla-juridica)** *(en producción)* | SaaS multi-tenant de gestión para estudios jurídicos, con invitaciones, 2FA con códigos de recuperación y paneles por rol | **Laravel** · **PostgreSQL** · **Docker** |
+| ❄️ | **Restauración de Windows al reiniciar** | El equipo vuelve a un estado limpio en cada reinicio, compatible con BitLocker y HVCI | Driver en **C** · servicio y consola en **C#** |
+| 🧠 | **Vaults de conocimiento** | Plataformas de conocimiento para profesionales con datos sensibles, con un pipeline propio de OCR y anonimización sobre más de 500 casos médico-legales | **FastAPI** · vector store · servidores **MCP** · procesamiento local |
+| 🧰 | **Herramientas para Windows** | Utilidad de productividad con extensión de shell e instalador propio | **C#/.NET 8** · **C++** |
 
-**Además**, diseño y desarrollo plataformas de gestión de conocimiento a medida para profesionales con datos sensibles — por ejemplo, un vault de conocimiento + asistente de redacción para un perito médico (medicina legal), con arquitectura aislada, pipeline propio de anonimización de documentos (OCR + detección de PII) y procesamiento local para todo dato personal de terceros.
+<sub>Otros: sistema de videovigilancia local (Python, ONVIF), app de transporte público con estimación de arribos (Python + PostgreSQL), procesamiento automatizado de extractos bancarios y una app móvil en React Native/Expo.</sub>
 
-<br>
+---
 
-### Experiencia Relevante
+### 🛠️ Stack
 
-- **Fundador y desarrollador — INTEA Corporate**
-  2025 – actualidad · Remoto
-  Productos SaaS propios (Cerebro MCP, Casilla Jurídica, Neural) · Infraestructura propia (VPS, DNS, backups) · Marketing digital y SEO/GEO · Sitios para clientes reales (`intea.com.ar`, `durbano.ar`, `lopezhr.com`, `nicolaslevin.com`, `damka.com.ar`, `rutscatering.com.ar`)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,go,ts,js,react,nextjs,nodejs,php,laravel&perline=10" alt="Lenguajes y frameworks"/><br>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,c,cpp,java,postgres,mysql,sqlite,tailwind,html&perline=10" alt="Lenguajes y bases de datos"/><br>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,bash,powershell,git,github,githubactions,vscode&perline=10" alt="Infraestructura y herramientas"/>
+</p>
 
-- **Desarrollo de producto — Vaults de conocimiento**
-  2026 – actualidad · Remoto
-  Plataformas de gestión de conocimiento (FastAPI + vector store) para profesionales con datos sensibles, con pipelines propios de anonimización y curación
+---
 
-- **Sistemas — Estudio Jurídico Mindel**
-  May 2024 – actualidad
-  Soporte T1/T2 · Gestión de redes · Infraestructura tecnológica
+### ⚙️ Cómo trabajo
 
-- **Sistemas — Natan Gesang Institution**
-  Feb 2024 – Jun 2025
-  Soporte técnico · Google Workspace · Hardware
+- **Ramas por tarea, revisión de código** e integración solo con la verificación en verde: tests, lint, tipos y E2E.
+- **Tests de verdad:** pytest en paralelo, `go test -race`, PHPUnit y Playwright, además de pruebas de concurrencia, de fallas y de restauración de backups.
+- **Decisiones documentadas:** ADR y registro de riesgos; planifico antes de codificar y depuro buscando la causa raíz.
+- **Seguridad por defecto:** consultas parametrizadas, escape de salida, CSRF, validación del lado del servidor, roles de mínimo privilegio y servidores endurecidos (SSH solo con clave, fail2ban).
+- **Operación:** migraciones versionadas y reversibles, despliegues con dry-run y aviso por correo, monitoreo de salud y backups offsite.
+- **Desarrollo asistido por IA, con criterio:** Claude Code y Codex orquestando agentes en varios equipos, y revisión de código con modelos locales (Ollama).
 
-- **Desarrollo Web — Freelance**
-  Dic 2022 – 2025
-  Sitios profesionales · Frontend + Backend · SEO — esta etapa dio origen a INTEA
+---
 
-<br>
+### 🌐 Sitios en producción para clientes
 
-### Clientes — Freelance (PHP vanilla, sin frameworks pesados)
+| Sitio | Rubro |
+|---|---|
+| [intea.com.ar](https://intea.com.ar) | Estudio de desarrollo de software (propio): SEO técnico, schema y GEO |
+| [durbano.ar](https://durbano.ar) | Inmobiliaria en CABA: venta, alquiler y tasaciones, con panel de administración |
+| [damka.com.ar](https://damka.com.ar) | Venta, alquiler y soporte técnico de impresoras |
+| [lopezhr.com](https://lopezhr.com) | Consultora de recursos humanos |
+| [rutscatering.com.ar](https://rutscatering.com.ar) | Gastronomía y catering, con kit de marca rediseñado |
+| [nicolaslevin.com](https://nicolaslevin.com) | Portfolio de artista |
 
-| Proyecto | Rubro | Enlace |
-|---|---|---|
-| damka.com.ar | Venta, alquiler y soporte técnico de impresoras (Ricoh, Brother) | [→ damka.com.ar](https://damka.com.ar) |
-| durbano.ar | Inmobiliaria premium — venta, alquiler, tasaciones (CABA) | [→ durbano.ar](https://durbano.ar) |
-| lopezhr.com | Consultora RRHH — institucional + ATS/CRM propio | [→ lopezhr.com](https://lopezhr.com) |
-| nicolaslevin.com | Marca personal / artista — booking y portfolio | [→ nicolaslevin.com](https://nicolaslevin.com) |
-| rutscatering.com.ar | Gastronomía y catering — catálogo de servicios | [→ rutscatering.com.ar](https://rutscatering.com.ar) |
+---
 
-**Portfolio propio**
+### 📂 Repositorios públicos
 
-| Proyecto | Descripción | Enlace |
-|---|---|---|
-| tuportafolio.com.ar | Portfolio builder multi-tenant — producto propio | [→ tuportafolio.com.ar](https://tuportafolio.com.ar) |
+| Repo | Descripción |
+|---|---|
+| [fisica-general-calc](https://github.com/juanisegura/fisica-general-calc) | Motor en Python/SymPy que deriva simbólicamente la propagación de errores para trabajos prácticos de Física (UADE) |
+| [utn-sistema-solicitudes](https://github.com/juanisegura/utn-sistema-solicitudes) | Sistema de solicitudes de soporte en PHP + MySQL sin frameworks: MVC liviano, front controller, CSRF, sesiones endurecidas y límite de intentos de login |
+| [SPAEB-V4.0](https://github.com/juanisegura/SPAEB-V4.0) | Procesamiento automatizado de extractos bancarios en Java + MySQL con patrón Strategy (Seminario de Práctica, Universidad Siglo 21) |
 
-**Académico**
+---
 
-| Proyecto | Descripción | Enlace |
-|---|---|---|
-| SPAEB | Conciliación bancaria automatizada — Java + MySQL, patrón Strategy, transacciones. Seminario de Práctica de Informática, Univ. Siglo 21 | [→ github.com/juanisegura/SPAEB-V4.0](https://github.com/juanisegura/SPAEB-V4.0) |
+### 🎓 Formación
 
-→ [Portafolio completo](https://tuportafolio.com.ar/juan-ignacio-segura/#proyectos)
+- **Analista Universitario en Sistemas de Computación**, Universidad Siglo 21 *(título obtenido)*
+- **Licenciatura en Informática**, Universidad Siglo 21 *(48 de 50 materias)*
+- **Ingeniería en Informática**, UADE *(en curso, 20 materias aprobadas)*
+- **UTN:** Experto Universitario en PHP y MySQL *(en curso)* · Professional Backend Developer · Diplomatura en Python · Data Engineering · Experto Universitario en Front End · Experto Universitario en Ethical Hacking
+- **Inglés:** First Certificate in English (Cambridge)
 
-<br>
+→ [Detalle de formación y certificados](https://tuportafolio.com.ar/juan-ignacio-segura/#educacion)
 
-### Formación & Certificaciones
-
-- Ingeniería en Informática — UADE *(en curso, 20 materias aprobadas)*
-- Licenciatura en Informática — Universidad Siglo XXI *(en curso, 48/50 materias)*
-- Professional Backend Developer — UTN *(en curso)*
-- Diplomatura en Python — UTN
-- Data Engineering — UTN
-- Professional Front End Developer — UTN
-- Experto Universitario en Ethical Hacking — UTN
-
-→ [Certificados y más detalles](https://tuportafolio.com.ar/juan-ignacio-segura/#educacion)
-
-<br>
+---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juanisegura&show_icons=true&theme=dracula&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=39c5cf" width="48%" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juanisegura&layout=compact&theme=dracula&hide_border=true&bg_color=0d1117&title_color=bb86fc&text_color=c9d1d9&langs_count=6" width="40%" alt="top langs" />
-</div>
 
-<br>
+**¿Tenés un proyecto o una propuesta?** Escribime a **[jigsegura03@gmail.com](mailto:jigsegura03@gmail.com)** o por [LinkedIn](https://www.linkedin.com/in/juanigsegura/).
 
-<div align="center">
-  <p><i>Construyendo productos SaaS propios y profundizando en IA aplicada, cloud y sistemas distribuidos</i></p>
-  <p><b>¡Hablemos!</b> → <a href="mailto:jigsegura03@gmail.com">jigsegura03@gmail.com</a></p>
 </div>
