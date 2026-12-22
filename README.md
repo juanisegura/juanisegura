@@ -2,7 +2,7 @@
 
 # Juan Ignacio Segura
 
-**Desarrollador fullstack y backend · Infraestructura y DevOps · Director de [INTEA Technologies](https://intea.com.ar)**
+**Desarrollador fullstack y backend · Infraestructura y DevOps · Software Engineer en [INTEA Technologies](https://intea.com.ar)**
 
 Diseño, construyo, despliego y opero software de punta a punta: desde el agente que corre en el equipo del cliente hasta la API, el panel web, el servidor y los backups.
 
